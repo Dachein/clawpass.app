@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 360px;
+  min-height: 320px;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #fafafa;
+}
+
+.header {
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.section {
+  padding: 16px;
+}
+
+.section h2 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.section h3 {
+  margin: 16px 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form input:focus {
+  outline: none;
+  border-color: #0066cc;
+}
+
+.form button {
+  padding: 10px;
+  margin-top: 4px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #0066cc;
+  color: #fff;
+}
+
+.form button:hover {
+  background: #0052a3;
+}
+
+.form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.row {
+  margin: 8px 0;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #0066cc;
+  color: #fff;
+  width: 100%;
+}
+
+.btn.primary:hover {
+  background: #0052a3;
+}
+
+.btn.secondary {
+  background: #e5e5e5;
+  color: #1a1a1a;
+  width: 100%;
+}
+
+.btn.secondary:hover {
+  background: #d0d0d0;
+}
+
+.btn.text {
+  background: transparent;
+  color: #666;
+}
+
+.btn.text:hover {
+  color: #1a1a1a;
+}
+
+.domain-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.domain-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  margin: 4px 0;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.domain-list li .domain {
+  font-weight: 500;
+}
+
+.domain-list li .meta {
+  font-size: 11px;
+  color: #666;
+}
+
+.secondary {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.secondary a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.secondary a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #c00;
+}
+
+.status {
+  margin: 4px 0;
+  font-size: 12px;
+  color: #060;
+}
+
+#md-status {
+  font-size: 12px;
+  color: #060;
+}

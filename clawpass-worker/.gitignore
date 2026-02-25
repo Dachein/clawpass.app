@@ -1,0 +1,5 @@
+.dev.vars
+.clawpass-token
+node_modules/
+.wrangler/
+dist/

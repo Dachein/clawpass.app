@@ -1,0 +1,19 @@
+{
+  "name": "clawpass-worker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^4.6.0",
+    "jose": "^5.9.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250919.0",
+    "typescript": "^5.4.0",
+    "wrangler": "^4.59.0"
+  }
+}

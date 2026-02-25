@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClawPass</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <h1>ClawPass</h1>
+    </header>
+
+    <section id="auth-section" class="section">
+      <h2>Sign in</h2>
+      <form id="login-form" class="form">
+        <input type="email" id="email" placeholder="Email" required autocomplete="email" />
+        <input type="password" id="password" placeholder="Password" required autocomplete="current-password" />
+        <button type="submit" id="login-btn">Sign in</button>
+      </form>
+      <p class="secondary">
+        <a href="#" id="show-signup">Create account</a>
+      </p>
+      <form id="signup-form" class="form hidden">
+        <input type="email" id="signup-email" placeholder="Email" required autocomplete="email" />
+        <input type="password" id="signup-password" placeholder="Password" required autocomplete="new-password" />
+        <button type="submit" id="signup-btn">Create account</button>
+      </form>
+      <p class="error" id="auth-error"></p>
+    </section>
+
+    <section id="main-section" class="section hidden">
+      <div class="row">
+        <button type="button" id="capture-btn" class="btn primary">Save cookies for this site</button>
+      </div>
+      <p class="status" id="capture-status"></p>
+      <h3>Saved domains</h3>
+      <ul id="domain-list" class="domain-list"></ul>
+      <div class="row">
+        <button type="button" id="generate-md-btn" class="btn secondary">Generate Clawpass.md</button>
+      </div>
+      <p class="secondary" id="md-status"></p>
+      <div class="row">
+        <button type="button" id="logout-btn" class="btn text">Sign out</button>
+      </div>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+name = "clawpass-worker"
+main = "src/index.ts"
+compatibility_date = "2024-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+routes = [
+  { pattern = "api.clawpass.app", custom_domain = true }
+]
+
+# Secrets (set via: wrangler secret put VAR_NAME)
+# SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY
+# COOKIE_ENCRYPTION_KEY (32-byte hex for AES-256)
+# JWT_SECRET (optional, for custom JWT validation; Supabase uses its own JWT)
+
+[vars]
+# Override in production
+API_BASE = "https://api.clawpass.app"
